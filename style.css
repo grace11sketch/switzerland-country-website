@@ -1,5 +1,5 @@
 .container {
-  width: 110%;
+  width: 100%;
   margin: auto;
   text-align: center;
   background-color: rgb(245, 7, 7);
@@ -8,24 +8,41 @@
 }
 
 .navbar {
-  background-color: #ee0909; /* Dark gray banner so white text pops */
-  text-align: center;        /* Centers the links in the middle of the banner */
-  padding: 15px;             /* Gives the banner some height */
-  margin-top: 10px;          /* Adds a small gap below your red Switzerland box */
+  background-color: #ee0909; 
+  text-align: center;        
+  padding: 15px;             
+  margin-top: 10px;          
 }
 
 .navbar a {
-  color: white;              /* Changes text from default blue to white */
-  text-decoration: none;     /* Removes the default underline */
-  margin: 0 25px;            /* Adds space to the left and right of each link */
+  color: white;              
+  text-decoration: none;     
+  margin: 0 30px;           
   font-size: 18px;
 }
 
 .navbar a:hover {
-  color: red;                /* Turns the link text red when your mouse hovers over it */
+  color: red;                
 }
 
   
 .navbar a:hover {
   color: rgb(233, 230, 230);               
 }
+
+p{
+  text-size-adjust: 100px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+.culture{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  background-color: rgba(209, 245, 7, 0.349);
+  border: 2px solid rgb(250, 246, 246);
+  padding: 20px;}
