@@ -1,3 +1,4 @@
+
 .container {
   width: 100%;
   margin: auto;
@@ -39,6 +40,10 @@ img {
   margin: 0 auto;
 }
 
+.banner{
+  text-align: center;
+}
+
 .culture{
   width: 100%;
   margin: auto;
@@ -73,10 +78,11 @@ img {
     }
 
     .content-box {
+      background-color: rgb(243, 216, 216);;
       display: inline-block;
       vertical-align: top;
-      width: 46%;
-      border: 3px solid red;
+      width: 48%;
+      border: 6px solid red;
       padding: 20px;
       margin: 0 1% 20px 2%;
     }
@@ -97,6 +103,72 @@ img {
     .content-text {
       margin: 0;
       font-size: 24px;
-      line-height: 1.45;
+  line-height: 1.45;
     }
 
+ .alphorn {
+   background-color: rgb(243, 216, 216);
+ display: inline-block;
+  vertical-align: top;
+ width: 43%;
+ border: 6px solid red;
+   padding: 20px;
+   margin: 0 1% 20px 2%;
+}
+
+.shutter img {
+  display: block;
+      max-width: 100%;
+      height: auto; 
+}
+
+.alphorn p {
+  font-size: 24px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.basel{
+  background-color: rgb(243, 216, 216);
+  display: inline-block;
+  vertical-align: top;
+  width: 46%;
+  border: 6px solid red;
+  padding: 20px;
+  margin: 0 1% 20px 2%;
+}
+
+.line img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.basel p{
+  font-size: 23px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.geneve{
+  background-color: rgb(243, 216, 216);
+  display: inline-block;
+  vertical-align: top;
+  width: 44%;
+  border: 6px solid red;
+  padding: 20px;
+  margin: 0 1% 20px 2%;
+}
+
+.escalade img{
+  display: block;
+  max-width: 100%;
+  height:auto;
+}
+
+.geneve p{
+  font-size: 23px;
+  line-height: 1.45;
+  margin: 0;
+}
+                      
