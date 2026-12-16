@@ -3,13 +3,13 @@
   width: 100%;
   margin: auto;
   text-align: center;
-  background-color: rgb(245, 7, 7);
-  border: 2px solid rgb(250, 246, 246);
+  background: linear-gradient(135deg, #f82d2d, #4a69f0de);
+  border: 5px solid rgb(247, 4, 4);
   padding: 20px;
 }
 
 .navbar {
-  background-color: #ee0909; 
+  background-color: #fd0d0dfa; 
   text-align: center;        
   padding: 15px;             
   margin-top: 10px;          
@@ -172,3 +172,21 @@ img {
   margin: 0;
 }
                       
+.banner {
+  background: linear-gradient(135deg, #eb4343, #4a69f0de);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: sans-serif;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #e62b2b;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
