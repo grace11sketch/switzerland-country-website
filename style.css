@@ -180,13 +180,5 @@ img {
   font-family: sans-serif;
 }
 
-.btn {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 10px 20px;
-  background: white;
-  color: #e62b2b;
-  text-decoration: none;
-  border-radius: 4px;
-  font-weight: bold;
-}
+
+
