@@ -12,12 +12,12 @@ video {
   width: 100%;
   height: 400px;
   margin-top: 20px;
-  border: 2px solid #00209F;
-  background-color: black;
+  border: 2px solid #e01212;
+  background-color: rgb(201, 171, 171);
 }
 
 .navbar {
-  background-color: #fd0d0dfa; 
+  background-color: #f89f9ffa; 
   text-align: center;        
   padding: 15px;             
   margin-top: 10px;          
@@ -31,7 +31,7 @@ video {
 }
 
 .navbar a:hover {
-  color: red;                
+  color: rgb(198, 135, 135);                
 }
 
   
@@ -39,18 +39,62 @@ video {
   color: rgb(233, 230, 230);               
 }
 
+.home{
+    background-color: rgb(243, 216, 216);
+      display: inline-block;
+      vertical-align: top;
+      width: 46%;
+      border: 6px solid rgba(230, 144, 144, 0.89);
+      margin: 0 1% 20px 2%
+}
+
 p{
   text-size-adjust: 100px;
 }
 
-img {
-  display: block;
-  margin: 0 auto;
+.Switzerland img {
+ flex-shrink: 0;
+      border: 6px solid #debbbb;
+      border-radius: 10px;
+      overflow: hidden;
+}
+
+.home img{
+   display: block;
+      max-width: 100%;
+      height: auto;
 }
 
 .banner{
   text-align: center;
 }
+
+.People{
+  background-color: rgb(243, 216, 216);
+      display: inline-block;
+      vertical-align: top;
+      width: 46%;
+      border: 6px solid rgba(230, 144, 144, 0.89);
+      margin: 0 1% 20px 2%
+}
+
+p{
+  text-size-adjust: 100px;
+}
+
+.Languages img {
+ flex-shrink: 0;
+      border: 6px solid #debbbb;
+      border-radius: 10px;
+      overflow: hidden;
+}
+
+.People img{
+   display: block;
+      max-width: 100%;
+      height: auto;
+}
+
 
 .culture{
   width: 100%;
@@ -85,33 +129,28 @@ img {
       margin: 0;
     }
 
-    .content-box {
-      background-color: rgb(243, 216, 216);;
-      display: inline-block;
-      vertical-align: top;
-      width: 48%;
-      border: 6px solid red;
-      padding: 20px;
-      margin: 0 1% 20px 2%;
+
+
+    .Silvesterchlausen{
+       background-color: rgb(243, 216, 216);
+ display: inline-block;
+  vertical-align: top;
+ width: 46%;
+ border: 6px solid rgba(224, 196, 221, 0.897);
+   padding: 20px;
+   margin: 0 1% 20px 2%;
     }
     
-    .image {
-      flex-shrink: 0;
-      border: 3px solid #808080;
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
-    .image {
-      display: block;
-      max-width: 125%;
-      height: auto;
+    .Fager img {
+     display: block;
+      max-width: 100%;
+      height: auto; 
     }
 
     .content-text {
       margin: 0;
-      font-size: 24px;
-  line-height: 1.45;
+      font-size: 20px;
+  line-height: 1;
     }
 
  .alphorn {
@@ -119,7 +158,7 @@ img {
  display: inline-block;
   vertical-align: top;
  width: 43%;
- border: 6px solid red;
+ border: 6px solid rgba(224, 196, 221, 0.897);
    padding: 20px;
    margin: 0 1% 20px 2%;
 }
@@ -141,7 +180,7 @@ img {
   display: inline-block;
   vertical-align: top;
   width: 46%;
-  border: 6px solid red;
+  border: 6px solid  rgba(224, 196, 221, 0.897);
   padding: 20px;
   margin: 0 1% 20px 2%;
 }
@@ -163,7 +202,7 @@ img {
   display: inline-block;
   vertical-align: top;
   width: 44%;
-  border: 6px solid red;
+  border: 6px solid rgba(224, 196, 221, 0.897);
   padding: 20px;
   margin: 0 1% 20px 2%;
 }
@@ -196,13 +235,14 @@ img {
   padding: 20px;
 }
 
-#card1, #card2, #card3 {
+#card1, #card2, #card3, #card4, #card5 {
+  grid-column: span 2;
   flex: 1 1 0;                   
   min-width: 0;                   
   border: 1px solid #ddd;         
   border-radius: 10px;           
   padding: 15px;                  
-  background-color: #ffffff;
+  background-color: #becdee;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
 }
 
@@ -213,6 +253,86 @@ img {
   border-radius: 6px;
 }
 
+#card4, #card5 {
+  background-color: #e8dbf8; /* Makes the bottom 2 cards pink */
+}
+
+.cuisines {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+#card4 {
+  grid-column: 2 / span 2;
+}
+
+#card5 {
+  grid-column: 4 / span 2;
+}
+
+.matterhorn{
+   background-color: rgb(243, 216, 216);
+  display: inline-block;
+  vertical-align: top;
+  width: 46%;
+  border: 6px solid  rgba(144, 181, 230, 0.89);
+  padding: 20px;
+  margin: 0 1% 20px 2%;
+}
+
+.matterhorn img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.lauterbrunnen{
+  background-color: rgb(243, 216, 216);
+ display: inline-block;
+  vertical-align: top;
+ width: 46%;
+ border: 6px solid rgba(144, 181, 230, 0.89);
+   padding: 20px;
+   margin: 0 1% 20px 2%;
+}
+
+.lauterbrunnen img{
+   display: block;
+      max-width: 100%;
+      height: auto;
+}
 
 
+.Chapel{
+   background-color: rgb(243, 216, 216);
+  display: inline-block;
+  vertical-align: top;
+  width: 46%;
+  border: 6px solid  rgba(144, 181, 230, 0.89);
+  padding: 20px;
+  margin: 0 1% 20px 2%;
+}
 
+.Chapel img{
+  display: block;
+  max-width: 100%;
+  height:auto;
+}
+
+.Kleine{
+   background-color: rgb(243, 216, 216);
+  display: inline-block;
+  vertical-align: top;
+  width: 46%;
+  border: 6px solid  rgba(144, 181, 230, 0.89);
+  padding: 20px;
+  margin: 0 1% 20px 2%;
+}
+
+.Kleine img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
